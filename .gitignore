@@ -1,0 +1,23 @@
+# Dataset (terlalu besar untuk GitHub)
+data/
+
+# Checkpoint model (bisa ratusan MB)
+checkpoints/
+
+# File Python sementara
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
