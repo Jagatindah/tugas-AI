@@ -1,9 +1,6 @@
 # Dataset (terlalu besar untuk GitHub)
 data/
 
-# Checkpoint model (bisa ratusan MB)
-checkpoints/
-
 # File Python sementara
 __pycache__/
 *.pyc
